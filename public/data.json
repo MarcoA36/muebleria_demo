@@ -1,0 +1,145 @@
+{
+  "brand": "Muebleria",
+  "tagline": "Origen natural con diseño atemporal",
+  "season": "SS 25/26",
+  "hero": {
+    "title": "Outdoor is a never-ending exploration",
+    "subtitle": "Muebles y accesorios de diseño contemporáneo"
+  },
+  "categories": [
+    {
+      "id": "aluminio",
+      "name": "Aluminio",
+      "description": "Estructuras fuertes para tus espacios exteriores",
+      "icon": "⚙️"
+    },
+    {
+      "id": "teca",
+      "name": "Teca",
+      "description": "La calidez única de la madera natural",
+      "icon": "🌳"
+    },
+    {
+      "id": "resina",
+      "name": "Resina sintética",
+      "description": "Variedad de pantallas para una iluminación soñada",
+      "icon": "💡"
+    }
+  ],
+  "featured": [
+    {
+      "id": 1,
+      "name": "Silla Loire",
+      "price": 690.00,
+      "currency": "USD",
+      "image": "/silla-loire.jpg",
+      "category": "teca",
+      "stock": false,
+      "description": "Silla elegante con estructura de roble natural y diseño escandinavo atemporal",
+      "details": {
+        "material": "Madera de roble",
+        "dimensions": "45cm x 45cm x 85cm",
+        "weight": "6kg",
+        "features": ["Diseño ergonómico", "Acabado natural", "Fácil de limpiar"]
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sillón Loire",
+      "price": 1500.00,
+      "currency": "USD",
+      "image": "/sillon-loire.jpg",
+      "category": "teca",
+      "stock": true,
+      "description": "Sillón de lujo con estructura de madera natural y tapizado en lino premium",
+      "details": {
+        "material": "Madera de roble + Lino",
+        "dimensions": "80cm x 85cm x 90cm",
+        "weight": "25kg",
+        "features": ["Tapizado premium", "Estructura robusta", "Diseño atemporal", "Muy cómodo"]
+      }
+    },
+    {
+      "id": 3,
+      "name": "Lámpara Core",
+      "price": 290.00,
+      "currency": "USD",
+      "image": "/lampara-core.jpg",
+      "category": "resina",
+      "stock": false,
+      "description": "Lámpara colgante con pantalla de resina sintética y diseño minimalista",
+      "details": {
+        "material": "Resina sintética + Aluminio",
+        "dimensions": "30cm de diámetro x 25cm alto",
+        "weight": "2kg",
+        "features": ["Luz cálida", "Dimeable", "Cables ocultos", "Diseño moderno"]
+      }
+    },
+    {
+      "id": 4,
+      "name": "Sofá Loire",
+      "price": 2000.00,
+      "currency": "USD",
+      "image": "/sofa-loire.jpg",
+      "category": "teca",
+      "stock": true,
+      "description": "Sofá de lujo con marco de teca y tapizado en lino orgánico",
+      "details": {
+        "material": "Teca + Lino orgánico",
+        "dimensions": "200cm x 95cm x 85cm",
+        "weight": "55kg",
+        "features": ["Muy espacioso", "Cómodo", "Estructura resistente", "Aspecto elegante"]
+      }
+    },
+    {
+      "id": 5,
+      "name": "Lámpara Core Grande",
+      "price": 390.00,
+      "currency": "USD",
+      "image": "/lampara-core.jpg",
+      "category": "resina",
+      "stock": true,
+      "description": "Lámpara colgante grande con pantalla de resina sintética",
+      "details": {
+        "material": "Resina sintética + Aluminio",
+        "dimensions": "40cm de diámetro x 30cm alto",
+        "weight": "3kg",
+        "features": ["Luz cálida ajustable", "Dimeable", "Para espacios grandes", "Diseño sofisticado"]
+      }
+    },
+    {
+      "id": 6,
+      "name": "Mesa Nivo",
+      "price": 690.00,
+      "currency": "USD",
+      "image": "/mesa-nivo.jpg",
+      "category": "aluminio",
+      "stock": true,
+      "description": "Mesa minimalista con tapa de teca y estructura de aluminio",
+      "details": {
+        "material": "Teca + Aluminio",
+        "dimensions": "120cm x 70cm x 75cm",
+        "weight": "18kg",
+        "features": ["Muy resistente", "Fácil de limpiar", "Diseño contemporáneo", "Estable"]
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Diseño y producción",
+      "description": "Productos desarrollados en Singapur, Tailandia e Indonesia"
+    },
+    {
+      "title": "Envíos",
+      "description": "Entregas inmediatas con stock local"
+    },
+    {
+      "title": "Soporte",
+      "description": "Nuestro equipo de soporte está disponible 24/7"
+    },
+    {
+      "title": "Pasarela de pagos",
+      "description": "Todos los pagos se procesan de forma segura a través de MercadoPago"
+    }
+  ]
+}
